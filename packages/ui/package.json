@@ -21,10 +21,12 @@
     "@storybook/react-webpack5": "9.1.8",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "storybook": "9.1.8"
+    "storybook": "9.1.8",
+    "typescript": "^5",
+    "tsup": "^8"
   },
   "peerDependencies": {
-    "react": "19.1.0",
-    "react-dom": "19.1.0"
+    "react": "^19",
+    "react-dom": "^19"
   }
 }
