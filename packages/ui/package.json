@@ -2,11 +2,10 @@
   "name": "@pulsegrid/ui",
   "version": "1.0.0",
   "description": "Shared UI components for PulseGrid",
-  "main": "./dist/index.js",
-  "module": "./dist/index.mjs",
-  "types": "./dist/index.d.ts",
+  "main": "./src/index.tsx",
+  "types": "./src/index.tsx",
   "scripts": {
-    "build": "tsup src/index.tsx --format cjs,esm --dts",
+    "build": "echo 'No build needed - using source directly'",
     "test": "echo \"Error: no test specified\" && exit 1",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
@@ -22,8 +21,8 @@
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "storybook": "9.1.8",
-    "typescript": "^5",
-    "tsup": "^8"
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
   },
   "peerDependencies": {
     "react": "^19",
