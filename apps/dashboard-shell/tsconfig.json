@@ -27,10 +27,13 @@
         "./src/*"
       ],
       "@pulsegrid/ui/*": [
-        "../../packages/ui/*"
+        "../../packages/ui/src/*"
       ],
       "@pulsegrid/types/*": [
-        "../../packages/types/*"
+        "../../packages/types/src/*"
+      ],
+      "@pulsegrid/config-custom/*": [
+        "../../packages/config-custom/src/*"
       ]
     }
   },
