@@ -1,9 +1,12 @@
 {
   "name": "@pulsegrid/ui",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Shared UI components for PulseGrid",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
   "scripts": {
+    "build": "tsup src/index.tsx --format cjs,esm --dts",
     "test": "echo \"Error: no test specified\" && exit 1",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
