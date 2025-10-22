@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Button } from "@pulsegrid/ui";
 
 export default function Home() {
   return (
@@ -24,6 +25,15 @@ export default function Home() {
             Save and see your changes instantly.
           </li>
         </ol>
+
+        <div className="flex gap-4 items-center flex-col sm:flex-row">
+          <Button variant="primary" onClick={() => console.log('Dashboard Shell - Primary clicked')}>
+            Dashboard Shell - Primary Button
+          </Button>
+          <Button variant="secondary" onClick={() => console.log('Dashboard Shell - Secondary clicked')}>
+            Dashboard Shell - Secondary Button
+          </Button>
+        </div>
 
         <div className="flex gap-4 items-center flex-col sm:flex-row">
           <a
